@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "463434762818",
+    "project_id": "zego-app-259c9",
+    "storage_bucket": "zego-app-259c9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:463434762818:android:25340c413cb26673a33bdb",
+        "android_client_info": {
+          "package_name": "com.example.zego_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD66zBHDBYlIUMXSshOhHz5MzCxqH-2HFI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
